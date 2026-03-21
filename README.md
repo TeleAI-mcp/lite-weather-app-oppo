@@ -1,2 +1,3 @@
-# lite-weather-app-oppo
-Automated issue comment bot repository
+# Lite Weather App Oppo
+
+Automated issue comment bot repository.
